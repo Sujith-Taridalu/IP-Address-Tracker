@@ -15,4 +15,17 @@ Display of essential geographical details including city, country, and coordinat
 Lightweight and quick to deploy.
 
 
+## Setup
+
+1. Get a free API key from [ipgeolocation.io](https://ipgeolocation.io).
+2. Install the dependency: `pip install requests` (Tkinter ships with most Python installs).
+3. Set the key as an environment variable and run the app:
+
+```bash
+export IPGEOLOCATION_API_KEY="your_key_here"
+python project.py
+```
+
+The key is read from the environment and is never stored in the code.
+
 This project is hosted on GitHub and is open for contributions, improvements, or suggestions. Feel free to explore, use, and enhance it!
